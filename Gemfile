@@ -13,5 +13,5 @@ group :development, :test do
   gem 'rubocop', '~> 1.92', require: false
   gem 'simplecov', '~> 1.3', require: false
   gem 'timecop', '~> 0.9'
-  gem 'webmock', '~> 3.29'
+  gem 'webmock', '~> 4.3'
 end
